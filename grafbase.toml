@@ -1,0 +1,5 @@
+[extensions.rest]
+path = "./my-rest-extension/rest/build"
+
+[subgraphs.countries]
+schema_path = "schema.graphql"

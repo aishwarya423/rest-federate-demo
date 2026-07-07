@@ -1,0 +1,14 @@
+add code from 
+https://github.com/grafbase/grafbase/tree/main/examples/rest-extension
+
+run 
+aishwaryapalarapu@Aishwaryas-MacBook-Air rest-federate-demo % npx grafbase dev
+Grafbase CLI 0.105.1
+
+Installing extensions...
+Error: HTTP error downloading extension from https://extensions.grafbase.com/extensions/rest/0.5.0/manifest.json: 404 Not Found
+
+> grafbase_extensions/rest/0.5.2 folder will created (git ignored folder)
+
+replace all
+"0.5.0" with "0.5.2"
